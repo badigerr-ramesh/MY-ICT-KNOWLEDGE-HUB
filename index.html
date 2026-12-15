@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="MY ICT KNOWLEDGE HUB — a public resource centre for ICT learning, applications, tutorials and troubleshooting.">
+  <meta name="theme-color" content="#10243a">
+  <title>MY ICT KNOWLEDGE HUB</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="MY ICT KNOWLEDGE HUB home">
+      <span class="brand-mark">ICT</span>
+      <span><strong>MY ICT</strong><small>KNOWLEDGE HUB</small></span>
+    </a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <nav class="main-nav" id="mainNav" aria-label="Main navigation">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#pdfs" class="nav-link">PDF Library</a>
+      <a href="#apps" class="nav-link">Applications</a>
+      <a href="#videos" class="nav-link">Videos</a>
+      <a href="#audio" class="nav-link">Audio</a>
+      <a href="#solutions" class="nav-link">IT Solutions</a>
+      <a href="#tips" class="nav-link">Tips & Tricks</a>
+      <a href="#about" class="nav-link">About</a>
+    </nav>
+    <button class="theme-toggle" id="themeToggle" aria-label="Switch colour theme" title="Switch colour theme">☾</button>
+  </header>
+
+  <main id="main">
+    <section class="hero" id="home">
+      <div class="hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow"><span class="pulse"></span> YOUR DIGITAL ICT RESOURCE CENTRE</div>
+          <h1>Learn. Explore.<br><span>Solve with ICT.</span></h1>
+          <p class="hero-text">A practical knowledge hub for technology resources, useful applications, tutorials and everyday IT solutions.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#resources">Explore resources <span>→</span></a>
+            <a class="btn btn-ghost" href="#solutions">Find IT solutions</a>
+          </div>
+          <div class="hero-note"><span class="note-icon">✦</span> Resources for students, teachers and IT professionals</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+          <div class="device-card">
+            <div class="device-top"><i></i><i></i><i></i><span>ICT RESOURCE PORTAL</span></div>
+            <div class="device-screen">
+              <div class="screen-label">KNOWLEDGE AT YOUR FINGERTIPS</div>
+              <div class="screen-title">Your next<br>solution starts here.</div>
+              <div class="screen-bars"><b></b><b></b><b></b></div>
+              <div class="screen-icons"><span>PDF</span><span>▶</span><span>♪</span><span>IT</span></div>
+            </div>
+          </div>
+          <div class="float-chip chip-one">⌘ &nbsp; Learn</div>
+          <div class="float-chip chip-two">✧ &nbsp; Discover</div>
+        </div>
+      </div>
+      <div class="hero-stats">
+        <div><strong>01</strong><span>Knowledge library</span></div>
+        <div><strong>02</strong><span>Practical tutorials</span></div>
+        <div><strong>03</strong><span>Everyday IT support</span></div>
+      </div>
+    </section>
+
+    <section class="search-section" id="resources">
+      <div class="section-heading compact">
+        <div><span class="eyebrow">FIND WHAT YOU NEED</span><h2>Explore the resource hub</h2></div>
+        <p>Search by topic, title or category.</p>
+      </div>
+      <label class="search-box"><span aria-hidden="true">⌕</span><input id="resourceSearch" type="search" placeholder="Search PDFs, apps, tutorials, solutions..." autocomplete="off"><kbd>⌕</kbd></label>
+      <div class="filter-row" id="filterRow" aria-label="Filter resource categories">
+        <button class="filter-chip selected" data-filter="all">All resources</button>
+        <button class="filter-chip" data-filter="pdf">PDFs</button>
+        <button class="filter-chip" data-filter="app">Applications</button>
+        <button class="filter-chip" data-filter="video">Videos</button>
+        <button class="filter-chip" data-filter="audio">Audio</button>
+        <button class="filter-chip" data-filter="solution">IT solutions</button>
+        <button class="filter-chip" data-filter="tip">Tips</button>
+      </div>
+      <div class="resource-grid" id="resourceGrid" aria-live="polite"></div>
+      <p class="empty-state" id="emptyState" hidden>No matching resources yet. Try another search or category.</p>
+    </section>
+
+    <section class="category-section">
+      <div class="section-heading"><div><span class="eyebrow">BROWSE BY CATEGORY</span><h2>Everything in one place</h2></div><p>Choose a section to get started.</p></div>
+      <div class="category-grid">
+        <a class="category-card" href="#pdfs"><span class="category-icon icon-blue">▤</span><strong>PDF Library</strong><small>Notes, manuals & guides</small><span class="card-arrow">↗</span></a>
+        <a class="category-card" href="#apps"><span class="category-icon icon-purple">▦</span><strong>Useful Applications</strong><small>Software & online tools</small><span class="card-arrow">↗</span></a>
+        <a class="category-card" href="#videos"><span class="category-icon icon-orange">▶</span><strong>Video Tutorials</strong><small>Watch and learn</small><span class="card-arrow">↗</span></a>
+        <a class="category-card" href="#audio"><span class="category-icon icon-green">♫</span><strong>MP3 Library</strong><small>Audio learning resources</small><span class="card-arrow">↗</span></a>
+        <a class="category-card" href="#solutions"><span class="category-icon icon-cyan">⌘</span><strong>IT Solutions</strong><small>Troubleshooting guides</small><span class="card-arrow">↗</span></a>
+        <a class="category-card" href="#tips"><span class="category-icon icon-yellow">✦</span><strong>Tips & Tricks</strong><small>Shortcuts and useful tips</small><span class="card-arrow">↗</span></a>
+      </div>
+    </section>
+
+    <section class="content-section" id="pdfs">
+      <div class="section-heading"><div><span class="eyebrow">READ & DOWNLOAD</span><h2>PDF Library</h2></div><p>Study materials, manuals, reference documents and guides.</p></div>
+      <div class="simple-list" id="pdfList"></div>
+    </section>
+
+    <section class="content-section tinted" id="apps">
+      <div class="section-heading"><div><span class="eyebrow">TOOLS THAT HELP</span><h2>Useful Applications</h2></div><p>Handy software and online tools for everyday work.</p></div>
+      <div class="simple-list" id="appList"></div>
+    </section>
+
+    <section class="content-section" id="videos">
+      <div class="section-heading"><div><span class="eyebrow">WATCH & LEARN</span><h2>Video Tutorials</h2></div><p>Short demonstrations and ICT learning videos.</p></div>
+      <div class="media-grid" id="videoList"></div>
+    </section>
+
+    <section class="content-section tinted" id="audio">
+      <div class="section-heading"><div><span class="eyebrow">LISTEN & LEARN</span><h2>MP3 Library</h2></div><p>Audio resources. Add only audio you own or are permitted to share.</p></div>
+      <div class="audio-list" id="audioList"></div>
+    </section>
+
+    <section class="content-section" id="solutions">
+      <div class="section-heading"><div><span class="eyebrow">FIX IT WITH CONFIDENCE</span><h2>IT Solutions & Troubleshooting</h2></div><p>Practical starting points for common technology problems.</p></div>
+      <div class="solution-grid" id="solutionList"></div>
+    </section>
+
+    <section class="content-section tinted" id="tips">
+      <div class="section-heading"><div><span class="eyebrow">WORK SMARTER</span><h2>ICT Tips & Tricks</h2></div><p>Small tips that make everyday technology easier.</p></div>
+      <div class="tips-grid" id="tipsList"></div>
+    </section>
+
+    <section class="about-section" id="about">
+      <div class="about-panel">
+        <div><span class="eyebrow">ABOUT THIS HUB</span><h2>Knowledge shared.<br><span>Technology simplified.</span></h2></div>
+        <p>MY ICT KNOWLEDGE HUB is a public digital resource centre designed to make useful ICT learning materials, applications, tutorials and troubleshooting information easier to discover.</p>
+        <a class="btn btn-light" href="mailto:your-email@example.com">Contact the administrator ↗</a>
+        <small class="contact-note">Replace this sample email address with your preferred contact address in index.html.</small>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="#home"><span class="brand-mark">ICT</span><span><strong>MY ICT</strong><small>KNOWLEDGE HUB</small></span></a>
+    <p>Learn • Explore • Download • Solve</p>
+    <small>© <span id="year"></span> MY ICT KNOWLEDGE HUB. Educational resource portal.</small>
+  </footer>
+  <script src="resources.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
